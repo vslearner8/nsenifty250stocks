@@ -1,0 +1,13 @@
+pandas
+numpy
+requests
+streamlit
+openpyxl
+xlsxwriter
+sqlalchemy
+apscheduler
+python-dotenv
+yfinance
+plotly
+mplfinance
+openai

@@ -1,0 +1,23 @@
+name: Daily NSE Refresh
+ 
+on:
+  schedule:
+    - cron: "30 12 * * 1-5"
+ 
+jobs:
+ 
+  refresh:
+ 
+    runs-on: ubuntu-latest
+ 
+    steps:
+ 
+      - uses: actions/checkout@v4
+ 
+      - uses: actions/setup-python@v5
+ 
+      - run: |
+          pip install -r requirements.txt
+ 
+      - run: |
+          python scripts/daily_update.py
